@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>OpenAgentic Desk — Worldwide Agentic Web MVP 0.3</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <div class="logo">OA</div>
+      <div>
+        <h1>OpenAgentic Desk</h1>
+        <p>Conforming Worldwide Agentic Web MVP 0.3 Site · Browser Multi-Agent Runtime</p>
+      </div>
+    </div>
+    <div class="nav-links">
+      <a href="./agent-manifest.json" target="_blank">agent-manifest.json</a>
+      <a href="./networks/research_desk.json" target="_blank">networks/research_desk.json</a>
+      <a href="./runtime.mjs" target="_blank">runtime.mjs</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card">
+      <h2>
+        <span>1. Interact with Browser Agent Network</span>
+        <span id="runtimeBadge" style="font-size:11.5px;color:var(--emerald);">Loading manifest...</span>
+      </h2>
+      <div class="chips">
+        <button id="btnAudit" type="button">Audit MVP 0.3 Conformance</button>
+        <button id="btnWriteBrief" type="button">Draft &amp; Write Launch Brief to DOM</button>
+        <button id="btnPeerCheck" type="button">Verify Trust Boundary</button>
+      </div>
+      <textarea id="promptInput" placeholder="Ask the 4-agent browser network to audit this site, plan a workflow, or write a deliverable to the live DOM..."></textarea>
+      <div style="margin-top:10px;display:flex;gap:8px;align-items:center;">
+        <button id="btnRun" class="primary" type="button">Run Agent Network</button>
+        <span id="elapsedLabel" style="font-size:12px;color:var(--muted);"></span>
+      </div>
+
+      <div id="answerBox" class="answer-box" style="display:none;"></div>
+
+      <h2 style="margin-top:18px;"><span>2. Optional BYOK LLM Router &amp; Trust Boundary</span></h2>
+      <div class="grid-2">
+        <input id="byokBase" type="text" value="https://api.deepseek.com/v1/chat/completions" placeholder="OpenAI-compatible endpoint" />
+        <input id="byokModel" type="text" value="deepseek-chat" placeholder="Model name" />
+      </div>
+      <div style="margin-top:8px;">
+        <input id="byokKey" type="password" placeholder="Optional API key (never sent to linked peer sites; stripped by filterPrivateContext)" />
+      </div>
+
+      <h2 style="margin-top:18px;"><span>3. Linked Peer Agent Discovery (Consent-Gated)</span></h2>
+      <div style="display:flex;gap:8px;">
+        <input id="peerUrl" type="text" value="./agent-manifest.json" placeholder="CORS-enabled peer agent-manifest.json URL" />
+        <button id="btnLoadPeer" type="button">Inspect Peer</button>
+      </div>
+      <div id="peerStatus" style="margin-top:6px;font-size:12px;color:var(--amber);"></div>
+    </section>
+
+    <section class="card">
+      <h2>
+        <span>Live Multi-Agent Execution Trace</span>
+        <span id="hopCount" style="font-size:12px;color:var(--violet);">0 hops</span>
+      </h2>
+      <div id="traceList"></div>
+
+      <h2 style="margin-top:18px;">
+        <span>Host Website Live DOM Workspace</span>
+        <span style="font-size:11.5px;color:var(--muted);">Mutated by dom_inspector_agent</span>
+      </h2>
+      <div id="domNotes">
+        <div class="note-item">Initial host workspace ready. Ask the agent network to write a brief to see live DOM tool mutation.</div>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

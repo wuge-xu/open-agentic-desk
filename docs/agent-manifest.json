@@ -1,0 +1,44 @@
+{
+  "spec_profile": "worldwide-agentic-web-mvp-0.3",
+  "site_id": "wuge-xu.open-agentic-desk",
+  "title": "OpenAgentic Desk",
+  "description": "A conforming open agentic website with a portable 4-agent research & DOM-automation network running directly in the browser.",
+  "homepage": "https://wuge-xu.github.io/open-agentic-desk/",
+  "runtime": "./runtime.mjs",
+  "cors_enabled": true,
+  "networks": [
+    {
+      "id": "research_desk",
+      "name": "Research & DOM Automation Desk",
+      "front_agent": "concierge_front",
+      "definition_url": "./networks/research_desk.json",
+      "format": "json",
+      "capabilities": [
+        "task_decomposition",
+        "page_dom_read_write",
+        "manifest_conformance_audit",
+        "cross_site_agent_rpc"
+      ]
+    }
+  ],
+  "inference": {
+    "default_mode": "deterministic_local",
+    "supports_byok": true,
+    "compatible_protocols": ["openai-chat-completions"],
+    "suggested_models": ["deepseek-chat", "gpt-4.1-mini", "gemini-2.5-flash"]
+  },
+  "peer_links": {
+    "self_echo": "./networks/research_desk.json"
+  },
+  "peer_policy": {
+    "require_user_consent": true,
+    "allowed_origins": [
+      "https://wuge-xu.github.io",
+      "http://127.0.0.1",
+      "http://localhost"
+    ],
+    "strip_private_context": ["apiKey", "authorization", "cookie", "token"],
+    "max_hops": 6,
+    "max_runtime_ms": 15000
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "open-agentic-desk",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Worldwide Agentic Web MVP 0.3 conforming multi-agent website & browser runtime",
+  "scripts": {
+    "test": "node --test tests/runtime.test.mjs"
+  }
+}
