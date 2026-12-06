@@ -1,3 +1,6 @@
+> **Free Zero-Install Browser Tools (5 Live Tools, Zero Uploads):** https://wuge-xu.github.io/#tools
+> **Free Starter Kit ($0+ Pay What You Want):** https://chatterbox457.gumroad.com/l/yfqqr · **Use code LAUNCH25 for 25% OFF all commercial kits!**
+
 # OpenAgentic Desk
 
 
