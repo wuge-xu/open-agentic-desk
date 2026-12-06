@@ -1,5 +1,8 @@
 # OpenAgentic Desk
 
+
+> **Pro Commercial Kits & Support**: Looking for ready-to-deploy ZIP bundles, pre-verified test suites, and commercial-use templates? Check out our [Gumroad Engineering Store](https://chatterbox457.gumroad.com) ([\PLE-VerifyPro Suite\](https://chatterbox457.gumroad.com/l/nszjie) · [\Python Automation & Data QA Kit\](https://chatterbox457.gumroad.com/l/yuapxa)) or support on [Ko-fi](https://ko-fi.com/wugexu).
+
 > **Open Agentic Web Challenge ($10,000) Submission** — A conforming **Worldwide Agentic Web MVP Profile 0.3** website with a portable 4-agent network, browser runtime, live DOM tools, BYOK inference, and cross-site RPC trust boundaries.
 
 ## Live Public Agentic Website
