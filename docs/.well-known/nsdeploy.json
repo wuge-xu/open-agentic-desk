@@ -1,0 +1,18 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "research_desk",
+      "front_man": "concierge_front",
+      "aliases": [
+        "research_desk",
+        "concierge_front"
+      ],
+      "url": "research_desk"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}
